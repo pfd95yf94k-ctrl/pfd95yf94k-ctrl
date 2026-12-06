@@ -21,7 +21,6 @@ A surgical logbook for iPhone, iPad and Mac. An on-device AI camera reads operat
 - **Faunacator** — an iPhone app for Australian wildlife spotting.
 - **Eat Your Pancakes** — an iPhone study planner with optional training plans.
 - **The Surgical Exams** — a native iOS app for the surgicalexams.com study platform.
-- **Bron's World** — a native iPad game, built with SwiftUI and RealityKit.
 
 ## How I build
 
